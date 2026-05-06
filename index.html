@@ -1,0 +1,1064 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+ 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saylani Welfare Trust Clone</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-[#fcfdfd] text-[#1a1a1a]">
+
+    <!-- 1. TOP UTILITY BAR -->
+    <div class="hidden lg:flex items-center justify-between px-16 py-2 border-b border-gray-100 bg-white text-[13px] font-medium text-gray-500">
+        <div class="flex items-center gap-6">
+            <div class="flex items-center gap-2">
+                <i class="fa-regular fa-envelope text-green-600"></i> info@saylaniwelfare.com
+            </div>
+            <div class="flex items-center gap-2">
+                <i class="fa-brands fa-whatsapp text-green-600"></i> 0311 1729526
+            </div>
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-phone text-green-600"></i> +92 21 111 729 526
+            </div>
+        </div>
+        <div class="flex items-center gap-4">
+            <div class="flex items-center gap-2 border-r pr-4 border-gray-200">
+                <i class="fa-solid fa-globe"></i>
+                <select class="bg-transparent uppercase outline-none font-bold text-gray-700 cursor-pointer">
+                    <option>English</option>
+                </select>
+            </div>
+            <i class="fa-solid fa-cart-shopping cursor-pointer text-gray-700 hover:text-green-600"></i>
+            <button class="bg-[#004a99] text-white px-5 py-2 rounded-full font-bold flex items-center gap-2 hover:bg-blue-800 transition shadow-sm">
+                Qurbani 2026 <i class="fa-solid fa-plane-departure text-[10px]"></i>
+            </button>
+            <button class="bg-[#61b146] text-white px-5 py-2 rounded-full font-bold flex items-center gap-2 hover:bg-green-600 transition shadow-sm">
+                Donate Now <i class="fa-solid fa-heart text-[10px]"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- 2. MAIN NAVIGATION -->
+    <header class="flex items-center justify-between px-16 py-4 bg-white sticky top-0 z-50 shadow-sm">
+        <div class="flex-shrink-0">
+            <img src="https://i.brecorder.com/primary/2024/05/6637eb7e6d6ae.jpg" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1000px; height: 150px; margin: 0px; width: 250px;" alt="Saylani Trust marks 25th anniversary of continuous ..." jsname="kn3ccd">  
+        </div>
+        <nav class="hidden xl:flex items-center gap-7 text-[14.5px] font-semibold text-gray-600">
+            <a href="#" class="text-green-600 border-b-2 border-green-600 pb-1">Home</a>
+            <a href="#" class="hover:text-green-600 flex items-center gap-1 transition">About <i class="fa-solid fa-chevron-down text-[9px]"></i></a>
+            <a href="#" class="hover:text-green-600 flex items-center gap-1 transition">Services <i class="fa-solid fa-chevron-down text-[9px]"></i></a>
+            <a href="#" class="hover:text-green-600 flex items-center gap-1 transition">Media <i class="fa-solid fa-chevron-down text-[9px]"></i></a>
+            <a href="#" class="hover:text-green-600 transition">Contact Us</a>
+            <a href="#" class="hover:text-green-600 transition">Bank Details</a>
+            <a href="#" class="hover:text-green-600 transition">Donor Dashboard</a>
+            <a href="#" class="hover:text-green-600 transition">Be a Sponsor</a>
+        </nav>
+        <div class="xl:hidden">
+            <i class="fa-solid fa-bars text-2xl cursor-pointer"></i>
+        </div>
+    </header>
+
+    <!-- 3. HERO SECTION -->
+    <section class="relative px-8 lg:px-16 pt-12 lg:pt-20 pb-24 overflow-hidden">
+        <!-- Background Glow Decor -->
+        <div class="absolute -top-40 -left-40 w-[600px] h-[600px] bg-green-50/40 rounded-full blur-[120px] -z-10"></div>
+        
+        <div class="max-w-[1400px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-16">
+            
+            <!-- Left Text Content -->
+            <div class="lg:w-1/2 space-y-8">
+                <div class="inline-flex items-center gap-2 bg-[#f0f9eb] border border-[#e1f3d8] px-4 py-1.5 rounded-full text-[12px] font-bold text-[#61b146]">
+                    <i class="fa-solid fa-leaf text-[10px]"></i> Pakistan's Largest Welfare NGO
+                </div>
+                
+                <h1 class="text-[54px] lg:text-[76px] font-black leading-[1.05] tracking-tight text-gray-900">
+                    Welcome to <br>
+                    <span class="text-[#61b146] relative">
+                        Saylani Welfare
+                        <span class="absolute left-0 -bottom-2 w-full h-[6px] bg-[#61b146]/10 rounded-full"></span>
+                    </span> <br>
+                    International <br>
+                    Trust
+                </h1>
+
+                <p class="text-gray-500 text-[18px] leading-[1.7] max-w-[550px]">
+                    The largest NGO offering free daily meals to underprivileged families in 63+ areas. Working with local communities to support those in need across Pakistan. Together, we're making a difference every single day.
+                </p>
+
+                <div class="flex flex-wrap gap-5 pt-2">
+                    <button class="bg-[#61b146] text-white px-10 py-5 rounded-[22px] font-extrabold text-[18px] shadow-lg shadow-green-100 hover:scale-[1.03] transition active:scale-100">
+                        QURBANI 2026
+                    </button>
+                    <button class="bg-white text-[#61b146] border-2 border-gray-100 px-10 py-5 rounded-[22px] font-extrabold text-[18px] hover:bg-gray-50 hover:border-gray-200 transition">
+                        DONATE NOW
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right Image & Stats Card -->
+            <div class="lg:w-1/2 relative">
+            <!-- Main Image -->
+            <div class="relative rounded-[3rem] overflow-hidden shadow-2xl">
+              <img 
+                src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=2070" 
+                alt="Impact image" 
+                class="w-full h-[500px] object-cover"
+              />
+            </div>
+
+            <!-- Floating Impact Card -->
+            <div class="absolute -bottom-6 -left-4 md:-left-10 bg-white/90 backdrop-blur-md p-6 rounded-2xl shadow-xl border border-white/20 flex items-center gap-6 max-w-sm">
+              <div>
+                <h3 class="text-4xl font-black text-[#6ab43e]">450,000+</h3>
+                <p class="text-gray-900 font-bold text-sm uppercase tracking-tight">People Served Daily</p>
+                <p class="text-gray-500 text-xs mt-1 italic">Across 1138+ areas in Pakistan</p>
+              </div>
+              <div class="bg-[#6ab43e] p-3 rounded-xl shadow-lg shadow-green-200">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- 4. FLOATING WHATSAPP -->
+    <div class="fixed bottom-6 right-6 z-[100] hover:scale-110 transition cursor-pointer">
+        <div class="bg-[#25d366] text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-2xl">
+            <i class="fa-brands fa-whatsapp"></i>
+        </div>
+    </div>
+
+</body>
+</html>
+ 
+ <!-- LIVE APPEALS SECTION -->
+<section class="py-16 bg-white overflow-hidden">
+    <div class="max-w-[1400px] mx-auto px-8 lg:px-16 text-center">
+        <!-- Section Header -->
+        <div class="mb-12">
+            <span class="bg-[#f0f9eb] text-[#61b146] px-5 py-1.5 rounded-full text-[11px] font-extrabold tracking-widest uppercase border border-[#e1f3d8]">
+                Our Initiatives
+            </span>
+            <h2 class="text-[48px] font-black mt-4 text-gray-800">
+                Live <span class="text-[#61b146]">Appeals</span>
+            </h2>
+            <p class="text-gray-500 mt-2 text-lg max-w-2xl mx-auto leading-relaxed">
+                Making a difference in the lives of thousands every day through comprehensive welfare programs
+            </p>
+        </div>
+
+        <!-- Appeals Slider Wrapper -->
+        <div class="relative group">
+            <!-- Navigation Arrows -->
+            <button class="absolute left-[-40px] top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center text-gray-400 hover:text-green-600 transition">
+                <i class="fa-solid fa-chevron-left text-2xl"></i>
+            </button>
+            <button class="absolute right-[-40px] top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center text-gray-400 hover:text-green-600 transition">
+                <i class="fa-solid fa-chevron-right text-2xl"></i>
+            </button>
+
+            <!-- Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Card 1: Qurbani -->
+                <div class="text-left">
+                    <div class="relative mb-5 rounded-[30px] overflow-hidden group">
+                        <img src="https://www.thewarsifarm.com/cdn/shop/articles/656903790_1259610726346829_6784788494318368139_n_d60dd6b7-f3dc-472c-8143-77f9573d9981.jpg?v=1776157238" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1080px; height: 300px; margin: 0px; width: 400px;" alt="Qurbani Hissa Price in Karachi 2026 – Complete Rate Guide (Ijtimai, Premium  &amp Waqf) – The Warsi Farm" jsname="kn3ccd">  
+                        <div class="absolute bottom-4 left-4 bg-white p-2.5 rounded-xl shadow-lg">
+                           <span class="text-[#6ab43e]">🐑</span>>
+                        </div>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800">Qurbani 2026</h4>
+                    <p class="text-gray-500 text-[14px] mt-2 leading-relaxed line-clamp-3">
+                        Perform your Qurbani in accordance with Islamic principles and share its blessings with those in need. Your donation ensures fresh...
+                    </p>
+                    <a href="#" class="inline-flex items-center gap-1 mt-4 text-[#61b146] font-bold text-sm hover:gap-2 transition-all">
+                        Donate Now <i class="fa-solid fa-arrow-right-long text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Card 2: Fitra -->
+                <div class="text-left">
+                    <div class="relative mb-5 rounded-[30px] overflow-hidden group">
+                        <img src="https://saylaniwelfare.com/_next/image?url=https%3A%2F%2Fsaylaniwelfare.com%2Fapi%2Fmedia%2Ffile%2Ffitra-fidya-kaffara-cover.png&amp;w=3840&amp;q=75" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1920px; height: 300px; margin: 0px; width: 400px;" alt="Saylani Welfare | Non Governmental Organization in Pakistan" jsname="kn3ccd">
+                        <div class="absolute bottom-4 left-4 bg-white p-2.5 rounded-xl shadow-lg">
+                           <span class="text-[#6ab43e]">🏠</span>
+                        </div>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800">Fitra, Fidya and Kaffara</h4>
+                    <p class="text-gray-500 text-[14px] mt-2 leading-relaxed line-clamp-3">
+                        Fulfill your religious obligations through Fitra, Fidya, and Kaffara. Your contribution helps provide food and essential support to those in...
+                    </p>
+                    <a href="#" class="inline-flex items-center gap-1 mt-4 text-[#61b146] font-bold text-sm hover:gap-2 transition-all">
+                        Donate Now <i class="fa-solid fa-arrow-right-long text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Card 3: Sadqa -->
+                <div class="text-left">
+                    <div class="relative mb-5 rounded-[30px] overflow-hidden group">
+                        <img src="https://saylaniwelfare.com/api/media/file/sadqa-animal-thumb.png" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1080px; width: 300px; height:300x; margin: 0px;" alt="Sadqah / Aqiqah Animal" jsname="kn3ccd"> 
+                        <div class="absolute bottom-4 left-4 bg-white p-2.5 rounded-xl shadow-lg">
+                            <div class="absolute bottom-4 left-4 bg-white p-2 rounded-xl shadow-lg">
+               <span class="text-[#6ab43e]">🤝</span>
+            </div>
+                        </div>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800">Sadqa / Aqiqah Animal</h4>
+                    <p class="text-gray-500 text-[14px] mt-2 leading-relaxed line-clamp-3">
+                        Fulfill your Sadqa or Aqiqah through the sacrifice of animals in accordance with Islamic principles. Your donation shares blessings with...
+                    </p>
+                    <a href="#" class="inline-flex items-center gap-1 mt-4 text-[#61b146] font-bold text-sm hover:gap-2 transition-all">
+                        Donate Now <i class="fa-solid fa-arrow-right-long text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Card 4: Medical -->
+                <div class="text-left">
+                    <div class="relative mb-5 rounded-[30px] overflow-hidden group">
+                        <img src="https://saylaniwelfare.com/_next/image?url=https%3A%2F%2Fsaylaniwelfare.com%2Fapi%2Fmedia%2Ffile%2Fmedical%2520cover.png&amp;w=3840&amp;q=75" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1920px; width: 400px; height: 300px; margin: 0px;" alt="Saylani Welfare | Non Governmental Organization in Pakistan" jsname="kn3ccd">
+                        <div class="absolute bottom-4 left-4 bg-white p-2.5 rounded-xl shadow-lg">
+                            <span class="text-[#6ab43e]">🩺</span>
+                        </div>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800">Medical</h4>
+                    <p class="text-gray-500 text-[14px] mt-2 leading-relaxed line-clamp-3">
+                        Support medical causes that provide essential healthcare, treatment, and life-saving support to those in need. Your donation helps improve...
+                    </p>
+                    <a href="#" class="inline-flex items-center gap-1 mt-4 text-[#61b146] font-bold text-sm hover:gap-2 transition-all">
+                        Donate Now <i class="fa-solid fa-arrow-right-long text-xs"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- QUICK DONATE HEADER -->
+<section class="py-12 bg-[#fcfdfd]">
+    <div class="text-center">
+        <h2 class="text-[48px] font-black text-gray-800">
+            Quick <span class="text-[#61b146]">Donate</span>
+        </h2>
+        <p class="text-gray-500 mt-2 text-lg">Choose your cause and make an impact today</p>
+    </div>
+</section>
+
+
+
+
+<!-- FEATURED APPEALS SECTION (with Tab Navigation) -->
+<section class="py-8 bg-[#fcfdfd]">
+    <div class="max-w-[1400px] mx-auto px-8 lg:px-16">
+        
+        <!-- Tab Navigation Bar -->
+        <div class="flex flex-wrap justify-center items-center gap-4 lg:gap-12 mb-12">
+            <button class="bg-[#61b146] text-white px-8 py-2.5 rounded-full font-bold shadow-lg shadow-green-100 transition">General</button>
+            <button class="text-gray-600 font-bold hover:text-[#61b146] transition">Daily Food</button>
+            <button class="text-gray-600 font-bold hover:text-[#61b146] transition">Medical</button>
+            <button class="text-gray-600 font-bold hover:text-[#61b146] transition">Welfare</button>
+            <button class="text-gray-600 font-bold hover:text-[#61b146] transition">Education</button>
+        </div>
+
+        <!-- Featured Cards Slider Area -->
+        <div class="relative grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <!-- Left Arrow (Invisible on mobile, visible on group hover) -->
+            <button class="absolute -left-6 top-1/2 -translate-y-1/2 text-gray-400 hover:text-[#61b146] z-10 hidden lg:block">
+                <i class="fa-solid fa-chevron-left text-xl"></i>
+            </button>
+
+            <!-- Card 1: Qurbani -->
+            <div class="relative h-[420px] rounded-[45px] overflow-hidden group shadow-xl">
+                <img src="https://www.saylaniwelfare.com/_next/image?url=https%3A%2F%2Fsaylaniwelfare.com%2Fapi%2Fmedia%2Ffile%2FQurbani%2520cover.jpg&amp;w=3840&amp;q=75" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1280px; height: 420px; margin: 0px; width: 630px;" alt="Saylani Welfare International Trust - Pakistan | Saylani Welfare" jsname="kn3ccd">
+                <!-- Dark Gradient Overlay -->
+                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                
+                <!-- Badge -->
+                <div class="absolute top-6 right-6 bg-[#22c55e] text-white px-4 py-1 rounded-lg text-[10px] font-black tracking-widest uppercase">
+                    Qurbani
+                </div>
+
+                <!-- Content -->
+                <div class="absolute bottom-10 left-10 right-10 space-y-4">
+                    <h3 class="text-4xl font-black text-white">Qurbani 2026</h3>
+                    <p class="text-gray-200 text-sm leading-relaxed max-w-xs">
+                        Perform your Qurbani in accordance with Islamic principles and share its blessings with those in need. Your donation ensures fresh meat reaches deserving families during this sacred time.
+                    </p>
+                    <button class="bg-white text-[#1a1a1a] px-10 py-5 rounded-2xl font-black text-sm uppercase hover:bg-gray-100 transition">
+                        Book Now
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 2: Fitra -->
+            <div class="relative h-[420px] rounded-[45px] overflow-hidden group shadow-xl">
+                <img src="https://saylaniwelfare.com/_next/image?url=https%3A%2F%2Fsaylaniwelfare.com%2Fapi%2Fmedia%2Ffile%2Ffitra-fidya-kaffara-cover.png&amp;w=3840&amp;q=75" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1920px; height: 420px; margin: 0px; width: 630px;" alt="Saylani Welfare | Non Governmental Organization in Pakistan" jsname="kn3ccd">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                
+                <!-- Badge -->
+                <div class="absolute top-6 right-6 bg-[#22c55e] text-white px-4 py-1 rounded-lg text-[10px] font-black tracking-widest uppercase">
+                    Ramzan
+                </div>
+
+                <!-- Content -->
+                <div class="absolute bottom-10 left-10 right-10 space-y-4">
+                    <h3 class="text-4xl font-black text-white">Fitra, Fidya & Kaffara</h3>
+                    <p class="text-gray-200 text-sm leading-relaxed max-w-xs">
+                        Fulfill your religious obligations through Fitra, Fidya, and Kaffara.
+                    </p>
+                    <button class="bg-white text-[#1a1a1a] px-10 py-5 rounded-2xl font-black text-sm uppercase hover:bg-gray-100 transition">
+                        Donate Now
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right Arrow -->
+            <button class="absolute -right-6 top-1/2 -translate-y-1/2 text-gray-400 hover:text-[#61b146] z-10 hidden lg:block">
+                <i class="fa-solid fa-chevron-right text-xl"></i>
+            </button>
+        </div>
+
+        <!-- Big Centered Donate Button -->
+        <div class="flex justify-center mt-16 pb-12">
+            <button class="bg-[#61b146] text-white px-10 py-4 rounded-2xl font-black text-lg shadow-xl shadow-green-100 hover:scale-105 transition flex items-center gap-2 uppercase">
+                Donate Now <i class="fa-solid fa-chevron-right text-sm"></i>
+            </button>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+<!-- OUR IMPACT IN NUMBERS: STATS GRID -->
+<!-- This section fills the green background area from the previous part -->
+<section class="bg-[#61b146] py-20 text-white relative overflow-hidden">
+    <!-- Decorative background elements -->
+    <div class="absolute -right-20 -top-20 w-80 h-80 bg-white/5 rounded-full blur-3xl"></div>
+    <div class="absolute -left-10 bottom-0 w-40 h-40 bg-black/5 rounded-full blur-2xl"></div>
+    
+    <div class="max-w-[1400px] mx-auto px-8 lg:px-16 text-center relative z-10">
+        <h2 class="text-[52px] lg:text-[72px] font-black leading-tight">Our Impact In Numbers</h2>
+        <p class="text-lg font-medium opacity-90 mt-4">Real-time data showing our commitment to serving humanity</p>
+
+        <!-- Stats Grid -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-12 mt-20">
+            
+            <!-- Stat: Daily Meals -->
+            <div class="space-y-4">
+                <div class="bg-white/10 w-24 h-24 mx-auto rounded-[35px] flex items-center justify-center backdrop-blur-md border border-white/20 transition hover:scale-110">
+                    <i class="fa-solid fa-bowl-food text-3xl"></i>
+                </div>
+                <div class="text-[42px] lg:text-[54px] font-black leading-none">150,000+</div>
+                <p class="text-[13px] font-black uppercase tracking-[2px] opacity-80">Daily Meals</p>
+            </div>
+
+            <!-- Stat: Medical -->
+            <div class="space-y-4">
+                <div class="bg-white/10 w-24 h-24 mx-auto rounded-[35px] flex items-center justify-center backdrop-blur-md border border-white/20 transition hover:scale-110">
+                    <i class="fa-solid fa-hospital-user text-3xl"></i>
+                </div>
+                <div class="text-[42px] lg:text-[54px] font-black leading-none">2,500+</div>
+                <p class="text-[13px] font-black uppercase tracking-[2px] opacity-80">Medical Cases</p>
+            </div>
+
+            <!-- Stat: Education -->
+            <div class="space-y-4">
+                <div class="bg-white/10 w-24 h-24 mx-auto rounded-[35px] flex items-center justify-center backdrop-blur-md border border-white/20 transition hover:scale-110">
+                    <i class="fa-solid fa-graduation-cap text-3xl"></i>
+                </div>
+                <div class="text-[42px] lg:text-[54px] font-black leading-none">180,000+</div>
+                <p class="text-[13px] font-black uppercase tracking-[2px] opacity-80">Students</p>
+            </div>
+
+            <!-- Stat: Water -->
+            <div class="space-y-4">
+                <div class="bg-white/10 w-24 h-24 mx-auto rounded-[35px] flex items-center justify-center backdrop-blur-md border border-white/20 transition hover:scale-110">
+                    <i class="fa-solid fa-hand-holding-droplet text-3xl"></i>
+                </div>
+                <div class="text-[42px] lg:text-[54px] font-black leading-none">2,000+</div>
+                <p class="text-[13px] font-black uppercase tracking-[2px] opacity-80">Water Projects</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+<!-- WHAT WE ARE DOING SECTION -->
+<section class="py-20 bg-white">
+    <div class="max-w-[1400px] mx-auto px-8 lg:px-16 text-center">
+        
+        <!-- Badge -->
+        <span class="bg-[#f0f9eb] text-[#61b146] px-5 py-1.5 rounded-full text-[11px] font-extrabold tracking-widest uppercase border border-[#e1f3d8]">
+            Our Initiatives
+        </span>
+
+        <!-- Heading -->
+        <h2 class="text-[48px] font-black mt-4 text-[#1e274a]">
+            What We Are <span class="text-[#61b146]">Doing</span>
+        </h2>
+
+        <!-- Description -->
+        <div class="max-w-3xl mx-auto mt-6 text-gray-500 font-medium leading-relaxed">
+            <p>Our organization has a long tradition of serving humanity and empowering the underprivileged.</p>
+            <p>We are committed to making a tangible difference in the lives of those in need.</p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="flex flex-wrap justify-center items-center gap-4 mt-12">
+            <button class="bg-[#61b146] text-white px-10 py-3 rounded-full font-bold shadow-lg shadow-green-100 transition">All</button>
+            <button class="bg-white text-gray-600 border border-gray-100 px-10 py-3 rounded-full font-bold hover:bg-gray-50 transition">Medical</button>
+            <button class="bg-white text-gray-600 border border-gray-100 px-10 py-3 rounded-full font-bold hover:bg-gray-50 transition">Welfare</button>
+            <button class="bg-white text-gray-600 border border-gray-100 px-10 py-3 rounded-full font-bold hover:bg-gray-50 transition">Education</button>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+<!-- INITIATIVES GRID SECTION -->
+<section class="py-12 bg-white">
+    <div class="max-w-[1400px] mx-auto px-8 lg:px-16">
+        
+        <!-- Grid Container -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            
+            <!-- Card 1: Dastarkhwan -->
+            <div class="relative h-[240px] rounded-[25px] overflow-hidden group shadow-md">
+            <img src="https://www.saylaniwelfare.com/_next/image?url=https%3A%2F%2Fsaylaniwelfare.com%2Fapi%2Fmedia%2Ffile%2Fdastarkhwan.png&amp;w=3840&amp;q=75" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 800px; width: 300px; height: 300px; margin: 0px;" alt="Saylani Welfare International Trust - Pakistan | Saylani Welfare" jsname="kn3ccd">
+          
+                <div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
+                <div class="absolute bottom-6 left-0 right-0 flex justify-center">
+                    <span class="bg-white text-[#61b146] px-8 py-2.5 rounded-2xl font-black text-[13px] uppercase shadow-lg tracking-wider">
+                        Dastarkhwan
+                    </span>
+                </div>
+            </div>
+
+            <!-- Card 2: Clean Water (Special Overlay) -->
+            <div class="relative h-[240px] rounded-[25px] overflow-hidden group shadow-md">
+                <img src="https://saylaniwelfareusa.com/images/cloudinaryImages/services-sadiqah-clean-water-image.webp" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1000px; height: 260px; margin: 0px; width: 350px;" alt="Saylani Welfare Trust - USA - Services" jsname="kn3ccd">
+                <!-- Semi-transparent Overlay -->
+               
+            </div>
+
+            <!-- Card 3: SBIL -->
+            <div class="relative h-[240px] rounded-[25px] overflow-hidden group shadow-md">
+                <img src="https://saylaniwelfare.com/api/media/file/sbil.png" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1920px; width: 300px; height: 300px; margin: 0px;" alt="Saylani Welfare International Trust - Pakistan | Saylani Welfare" jsname="kn3ccd">
+                <div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
+                <div class="absolute bottom-6 left-0 right-0 flex justify-center">
+                    <span class="bg-white text-[#61b146] px-10 py-2.5 rounded-2xl font-black text-[13px] uppercase shadow-lg tracking-wider">
+                        SBIL
+                    </span>
+                </div>
+            </div>
+
+            <!-- Card 4: Old Age -->
+            <div class="relative h-[240px] rounded-[25px] overflow-hidden group shadow-md">
+                <img src="https://www.saylaniwelfare.com/_next/image?url=https%3A%2F%2Fsaylaniwelfare.com%2Fapi%2Fmedia%2Ffile%2Fold-age-home.png&amp;w=3840&amp;q=75" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 951px; width: 300px; height: 270px; margin: 0px;" alt="Saylani Welfare International Trust - Pakistan | Saylani Welfare" jsname="kn3ccd">
+                <div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
+                <div class="absolute bottom-6 left-0 right-0 flex justify-center">
+                    <span class="bg-white text-[#61b146] px-10 py-2.5 rounded-2xl font-black text-[13px] uppercase shadow-lg tracking-wider">
+                        Old Age
+                    </span>
+                </div>
+            </div>
+
+            <!-- Card 5: Orphanage -->
+            <div class="relative h-[240px] rounded-[25px] overflow-hidden group shadow-md">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTilExbq8ZcmLu-F4_g052bmaPFPzq-yst74A&amp;s" class="sFlh5c FyHeAf" alt="𝐀𝐥 𝐌𝐨𝐡𝐬𝐢𝐧 𝐒𝐰𝐞𝐞𝐭 𝐇𝐨𝐦𝐞 𝗗𝗼𝗻𝗮𝘁𝗲 𝗡𝗼𝘄:👇  https://saylaniwelfare.com/en/donate 𝗖𝗮𝗹𝗹 𝗨𝗔𝗡: +92-21-111-729-526 |  +92 311 1729526 #Saylani #AlMohsinSweetHome #Orphanage #School #Child  #SupportUs" jsname="JuXqh" style="max-width:600px; width: 300px; height: 300px;">
+                <div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
+                <div class="absolute bottom-6 left-0 right-0 flex justify-center">
+                    <span class="bg-white text-[#61b146] px-10 py-2.5 rounded-2xl font-black text-[13px] uppercase shadow-lg tracking-wider">
+                        Orphanage
+                    </span>
+                </div>
+            </div>
+
+            <!-- Card 6: Vocational Training -->
+            <div class="relative h-[240px] rounded-[25px] overflow-hidden group shadow-md">
+                <img src="https://www.saylaniwelfareuk.com/_next/image?url=https%3A%2F%2Fsaylaniwelfareuk.com%2Fapi%2Fmedia%2Ffile%2Fvocational%2520training%2520thumb.png&amp;w=3840&amp;q=75" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1080px; width: 300px; height: 300px; margin: 0px;" alt="Saylani Welfare International Trust" jsname="kn3ccd">
+                <div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
+                <div class="absolute bottom-6 left-0 right-0 flex justify-center">
+                    <span class="bg-white text-[#61b146] px-8 py-2.5 rounded-2xl font-black text-[11px] uppercase shadow-lg tracking-widest">
+                        Vocational Training
+                    </span>
+                </div>
+            </div>
+
+            <!-- Card 7: SMIT -->
+            <div class="relative h-[240px] rounded-[25px] overflow-hidden group shadow-md">
+                <img src="https://www.saylaniwelfare.com/_next/image?url=https%3A%2F%2Fsaylaniwelfare.com%2Fapi%2Fmedia%2Ffile%2FSMIT.jpg&amp;w=3840&amp;q=75" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1280px; width: 300px; height: 300px; margin: 0px;" alt="Saylani Welfare International Trust - Pakistan | Saylani Welfare" jsname="kn3ccd">
+                <div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
+                <div class="absolute bottom-6 left-0 right-0 flex justify-center">
+                    <span class="bg-white text-[#61b146] px-10 py-2.5 rounded-2xl font-black text-[13px] uppercase shadow-lg tracking-wider">
+                        SMIT
+                    </span>
+                </div>
+            </div>
+
+            <!-- Card 8: Mother & Child -->
+            <div class="relative h-[240px] rounded-[25px] overflow-hidden group shadow-md">
+                <img src="https://sa1s3optim.patientpop.com/assets/images/provider/photos/2720518.png" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1000px; width: 370px; height: 270px; margin: 0px;" alt="Do Kids Really Need Regular Check-Ups?: San Fernando Community Health  Center: Medical Center" jsname="kn3ccd">
+                <div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
+                <div class="absolute bottom-6 left-0 right-0 flex justify-center">
+                    <span class="bg-white text-[#61b146] px-8 py-2.5 rounded-2xl font-black text-[11px] uppercase shadow-lg tracking-widest">
+                        Mother & Child
+                    </span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS HEADER SECTION -->
+<section class="pt-16 pb-8 bg-white">
+    <div class="max-w-[1400px] mx-auto px-8 lg:px-16 text-center">
+        <!-- Badge -->
+        <span class="bg-[#f0f9eb] text-[#61b146] px-5 py-1.5 rounded-full text-[10px] font-black tracking-widest uppercase border border-[#e1f3d8]">
+            Our Testimonials
+        </span>
+
+        <!-- Heading -->
+        <h2 class="text-[52px] font-black mt-4 text-[#1e274a]">
+            What They <span class="text-[#61b146]">Say?</span>
+        </h2>
+    </div>
+</section>
+
+
+
+
+<!-- TESTIMONIAL SLIDER SECTION -->
+<section class="pb-24 bg-white relative">
+    <div class="max-w-[1400px] mx-auto px-8 lg:px-16">
+        
+        <div class="relative flex items-center gap-6">
+            <!-- Left Arrow -->
+            <button class="absolute -left-12 top-1/2 -translate-y-1/2 text-gray-300 hover:text-[#61b146] transition hidden xl:block">
+                <i class="fa-solid fa-arrow-left text-xl"></i>
+            </button>
+
+            <!-- Cards Container -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 w-full">
+                
+                <!-- Testimonial 1 -->
+               <div class="border border-gray-100 rounded-3xl p-8 shadow-sm hover:shadow-md transition-shadow bg-white">
+          <div class="flex items-start justify-between mb-6">
+            <div class="flex items-center gap-4">
+              <img src="https://saylaniwelfareusa.com/images/cloudinaryImages/testimonials-image1.webp" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 866px; width: 100px; height: 100px; margin: 0px;" alt="Saylani Welfare Trust - USA" jsname="kn3ccd">
+              <div>
+                <h4 class="text-lg font-black text-gray-900 leading-tight">Arshad Wali Muhammad</h4>
+                <p class="text-xs text-gray-500 font-bold mt-1">Group Director, Gerry's Group</p>
+                <div class="flex items-center gap-1 mt-2">
+                  <div class="flex text-yellow-400 text-sm">★★★★★</div>
+                  <span class="text-xs text-gray-400 font-bold">(4.5)</span>
+                </div>
+              </div>
+            </div>
+            <div class="text-right">
+               <span class="text-[40px] leading-none text-gray-100 font-serif block">"</span>
+               <span class="text-[10px] text-gray-900 font-black uppercase">4 Days Ago</span>
+            </div>
+          </div>
+          <div class="border-t border-gray-50 pt-6">
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Saylani Welfare Trust is a name that needs no introduction today. The journey this team embarked upon was made possible owing to their zeal, enthusiasm & commitment to the society and by the grace of Allah (SWT), it has become a name that we need and not just the one we want. I wish Saylani’s team all the success and blessing that they deserve for future.
+            </p>
+          </div>
+        </div>
+
+                <!-- Testimonial 2 -->
+             <div class="border border-gray-100 rounded-3xl p-8 shadow-sm hover:shadow-md transition-shadow bg-white">
+          <div class="flex items-start justify-between mb-6">
+            <div class="flex items-center gap-4">
+              <img src="https://res.cloudinary.com/saylani-welfare/image/upload/v1648319107/website-images/static/96.jpg" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1433px; width: 100px; height: 100px; margin: 0px;" alt="Saylani Mass IT Training" jsname="kn3ccd">
+              <div>
+                <h4 class="text-lg font-black text-gray-900 leading-tight">Asif Ismail</h4>
+                <p class="text-xs text-gray-500 font-bold mt-1">C.O.O. & Director, Premier Cables Pvt. Ltd</p>
+                <div class="flex items-center gap-1 mt-2">
+                  <div class="flex text-yellow-400 text-sm">★★★★★</div>
+                  <span class="text-xs text-gray-400 font-bold">(4.5)</span>
+                </div>
+              </div>
+            </div>
+            <div class="text-right">
+               <span class="text-[40px] leading-none text-gray-100 font-serif block">"</span>
+               <span class="text-[10px] text-gray-900 font-black uppercase">4 Days Ago</span>
+            </div>
+          </div>
+          <div class="border-t border-gray-50 pt-6">
+            <p class="text-gray-600 text-sm leading-relaxed">
+              When we talk about serving humanity, no second thought occurs other than Saylani Welfare Trust. Saylani is doing a tremendous job in terms of everything they do for a troubled humanity. From offering food to the hungry to arranging jobs for jobless people, arranging marriages and dowry for orphaned girls, and much more.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+            <!-- Right Arrow -->
+            <button class="absolute -right-12 top-1/2 -translate-y-1/2 text-gray-300 hover:text-[#61b146] transition hidden xl:block">
+                <i class="fa-solid fa-arrow-right text-xl"></i>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- OUR BLOGS HEADER SECTION -->
+<section class="py-16 bg-[#fcfdfd]">
+    <div class="max-w-[1400px] mx-auto px-8 lg:px-16 text-center">
+        <!-- Badge -->
+        <span class="bg-[#f0f9eb] text-[#61b146] px-5 py-1.5 rounded-full text-[10px] font-black tracking-widest uppercase border border-[#e1f3d8]">
+            Latest Blogs
+        </span>
+
+        <!-- Heading -->
+        <h2 class="text-[52px] font-black mt-4 text-[#1e274a]">
+            Our <span class="text-[#61b146]">Blogs</span>
+        </h2>
+
+        <!-- Subtext -->
+        <p class="text-gray-500 mt-4 text-[17px] font-medium">
+            Stay updated with insights, stories, and news from our welfare initiatives
+        </p>
+    </div>
+</section>
+
+
+
+<!-- BLOG GRID SECTION -->
+<section class="pb-16 bg-[#fcfdfd]">
+    <div class="max-w-[1400px] mx-auto px-8 lg:px-16">
+        
+        <!-- Blog Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            
+            <!-- Blog 1 -->
+            <div class="group cursor-pointer">
+                <div class="relative h-56 rounded-[25px] overflow-hidden mb-5 shadow-sm">
+                    <img src="https://saylaniwelfare.com/_next/image?url=https%3A%2F%2Fsaylaniwelfare.com%2Fapi%2Fmedia%2Ffile%2Fgoat-and-cow-donation.png&amp;w=3840&amp;q=75" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 462px; height: 270px; margin: 0px; width: 300px;" alt="Live vs Online Qurbani: Which Should You Choose? | Saylani Welfare" jsname="kn3ccd">
+                    <div class="absolute top-4 right-4 bg-[#61b146] text-white px-3 py-1 rounded-md text-[10px] font-bold">Blog</div>
+                </div>
+                <div class="flex items-center gap-2 text-gray-400 text-[11px] font-bold mb-2">
+                    <i class="fa-regular fa-clock"></i> 29/4/2026
+                </div>
+                <h4 class="text-[17px] font-black text-gray-800 leading-tight group-hover:text-[#61b146] transition-colors">
+                    Live vs Online Qurbani: Which Should You Choose?
+                </h4>
+                <p class="text-gray-400 text-[13px] mt-3 leading-relaxed line-clamp-2">
+                    Compare live and online Qurbani options to find what suits your needs best ensuring...
+                </p>
+            </div>
+
+            <!-- Blog 2 -->
+            <div class="group cursor-pointer">
+                <div class="relative h-56 rounded-[25px] overflow-hidden mb-5 shadow-sm">
+                    <img src="https://www.saylaniwelfare.com/_next/image?url=https%3A%2F%2Fsaylaniwelfare.com%2Fapi%2Fmedia%2Ffile%2Fgoats-in-meadows.png&amp;w=2048&amp;q=75" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1000px; width: 300px; height: 230px; margin: 0px;" alt="Donate a Bakra for Eid ul Adha: A Complete Guide | Saylani Welfare" jsname="kn3ccd">
+                    <div class="absolute top-4 right-4 bg-[#61b146] text-white px-3 py-1 rounded-md text-[10px] font-bold">Blog</div>
+                </div>
+                <div class="flex items-center gap-2 text-gray-400 text-[11px] font-bold mb-2">
+                    <i class="fa-regular fa-clock"></i> 29/4/2026
+                </div>
+                <h4 class="text-[17px] font-black text-[#61b146] leading-tight">
+                    Donate a Bakra for Eid ul Adha: A Complete Guide
+                </h4>
+                <p class="text-gray-400 text-[13px] mt-3 leading-relaxed line-clamp-2">
+                    Find out how to donate a Bakra for Eid ul Adha with this step-by-step guide...
+                </p>
+            </div>
+
+            <!-- Blog 3 -->
+            <div class="group cursor-pointer">
+                <div class="relative h-56 rounded-[25px] overflow-hidden mb-5 shadow-sm">
+                    <img src="https://saylaniwelfare.com/_next/image?url=https%3A%2F%2Fsaylaniwelfare.com%2Fapi%2Fmedia%2Ffile%2Fkid-whth-goat.png&amp;w=3840&amp;q=75" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1280px; width: 300px; height: 270px; margin: 0px;" alt="Cost of One Bakra: Impact of Many Meals for the Needy | Saylani Welfare" jsname="kn3ccd">
+                    <div class="absolute top-4 right-4 bg-[#61b146] text-white px-3 py-1 rounded-md text-[10px] font-bold">Blog</div>
+                </div>
+                <div class="flex items-center gap-2 text-gray-400 text-[11px] font-bold mb-2">
+                    <i class="fa-regular fa-clock"></i> 29/4/2026
+                </div>
+                <h4 class="text-[17px] font-black text-gray-800 leading-tight group-hover:text-[#61b146] transition-colors">
+                    Cost of One Bakra: Impact of Many Meals for the Needy
+                </h4>
+                <p class="text-gray-400 text-[13px] mt-3 leading-relaxed line-clamp-2">
+                    Discover how the cost of one Bakra can provide multiple meals for families in nee...
+                </p>
+            </div>
+
+            <!-- Blog 4 -->
+            <div class="group cursor-pointer">
+                <div class="relative h-56 rounded-[25px] overflow-hidden mb-5 shadow-sm">
+                    <img src="https://saylaniwelfare.com/_next/image?url=https%3A%2F%2Fsaylaniwelfare.com%2Fapi%2Fmedia%2Ffile%2Fsaylani-qurbani.png&amp;w=1080&amp;q=75" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 499px; width: 300px; height: 270px; margin: 0px;" alt="How Qurbani Fights Hunger and Malnutrition | Saylani Welfare" jsname="kn3ccd">
+                    <div class="absolute top-4 right-4 bg-[#61b146] text-white px-3 py-1 rounded-md text-[10px] font-bold">Blog</div>
+                </div>
+                <div class="flex items-center gap-2 text-gray-400 text-[11px] font-bold mb-2">
+                    <i class="fa-regular fa-clock"></i> 29/4/2026
+                </div>
+                <h4 class="text-[17px] font-black text-gray-800 leading-tight group-hover:text-[#61b146] transition-colors">
+                    How Qurbani Fights Hunger and Malnutrition
+                </h4>
+                <p class="text-gray-400 text-[13px] mt-3 leading-relaxed line-clamp-2">
+                    Your Qurbani donation provides essential meat to undernourished families, helping...
+                </p>
+            </div>
+
+        </div>
+
+        <!-- See More Button -->
+        <div class="flex justify-center mt-12">
+            <button class="bg-[#61b146] text-white px-10 py-3 rounded-full font-black text-sm uppercase flex items-center gap-2 shadow-lg shadow-green-100 hover:scale-105 transition">
+                See More <i class="fa-solid fa-chevron-right text-[10px]"></i>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- MEDIA UPDATES HEADER SECTION -->
+<section class="pt-24 pb-8 bg-white">
+    <div class="max-w-[1400px] mx-auto px-8 lg:px-16 text-center">
+        <!-- Badge -->
+        <span class="bg-[#f0f9eb] text-[#61b146] px-5 py-1.5 rounded-full text-[10px] font-black tracking-widest uppercase border border-[#e1f3d8]">
+            Latest Update
+        </span>
+
+        <!-- Heading -->
+        <h2 class="text-[52px] font-black mt-4 text-[#1a1a1a]">
+            Media <span class="text-[#61b146]">Updates</span>
+        </h2>
+
+        <!-- Subtext -->
+        <p class="text-gray-500 mt-4 text-[16px] font-medium max-w-2xl mx-auto leading-relaxed">
+            Making a difference in the lives of thousands every day through comprehensive welfare programs
+        </p>
+    </div>
+</section>
+
+
+
+
+<!-- VIDEO UPDATES GRID SECTION -->
+<section class="pb-16 bg-white">
+    <div class="max-w-[1400px] mx-auto px-8 lg:px-16">
+        
+        <!-- Video Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Video 1 -->
+            <div class="group cursor-pointer">
+                <div class="relative h-64 rounded-[25px] overflow-hidden mb-5 shadow-sm">
+                    <img src="https://saylaniwelfare.com/api/media/file/397fc672-07b3-41c3-8097-11d8cd9a559c.png" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 640px; width: 410px; height: 270px; margin: 0px;" alt="Media - Saylani Welfare | Saylani Welfare" jsname="kn3ccd">" 
+                    <div class="absolute top-4 right-4 bg-[#61b146] text-white px-3 py-1 rounded-md text-[10px] font-bold">Video</div>
+                    <!-- Play Overlay -->
+                    <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/20">
+                        <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-[#61b146]">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2 text-gray-400 text-[11px] font-bold mb-2">
+                    <i class="fa-regular fa-clock"></i> 19/1/2026
+                </div>
+                <h4 class="text-[17px] font-black text-gray-800 leading-tight group-hover:text-[#61b146] transition-colors">
+                    Maulana Abdul Habib Attari Visits Saylani Zaitoon Ashr...
+                </h4>
+            </div>
+
+            <!-- Video 2 -->
+            <div class="group cursor-pointer">
+                <div class="relative h-64 rounded-[25px] overflow-hidden mb-5 shadow-sm">
+                    <img src="https://saylaniwelfareuk.com/api/media/file/KAACIB%20and%20Saylani%20Job%20Fair.png" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 639px; width: 410px; height: 270px; margin: 0px;" alt="Saylani Welfare Trust - UK" jsname="kn3ccd">
+                    <div class="absolute top-4 right-4 bg-[#61b146] text-white px-3 py-1 rounded-md text-[10px] font-bold">Video</div>
+                    <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/20">
+                        <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-[#61b146]">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2 text-gray-400 text-[11px] font-bold mb-2">
+                    <i class="fa-regular fa-clock"></i> 19/1/2026
+                </div>
+                <h4 class="text-[17px] font-black text-[#61b146] leading-tight">
+                    Saylani Welfare Trust & KAACIB Job Fair
+                </h4>
+            </div>
+
+            <!-- Video 3 -->
+            <div class="group cursor-pointer">
+                <div class="relative h-64 rounded-[25px] overflow-hidden mb-5 shadow-sm">
+                    <img src="https://saylaniwelfare.com/_next/image?url=https%3A%2F%2Fsaylaniwelfare.com%2Fapi%2Fmedia%2Ffile%2Fb21f5be2-52b6-4725-a8c7-904a3d97b001.png&amp;w=3840&amp;q=75" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 633px; width: 410px; height: 270px; margin: 0px;" alt="Media - Saylani Welfare | Saylani Welfare" jsname="kn3ccd">
+                    <div class="absolute top-4 right-4 bg-[#61b146] text-white px-3 py-1 rounded-md text-[10px] font-bold">Video</div>
+                    <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/20">
+                        <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-[#61b146]">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2 text-gray-400 text-[11px] font-bold mb-2">
+                    <i class="fa-regular fa-clock"></i> 19/1/2026
+                </div>
+                <h4 class="text-[17px] font-black text-gray-800 leading-tight group-hover:text-[#61b146] transition-colors">
+                    Khyber Pakhtunkhwa Floods – Saylani Welfare Relief...
+                </h4>
+            </div>
+
+        </div>
+
+        <!-- See More Button -->
+        <div class="flex justify-center mt-12">
+            <button class="bg-[#61b146] text-white px-10 py-3 rounded-full font-black text-sm uppercase flex items-center gap-2 shadow-lg shadow-green-100 hover:scale-105 transition">
+                See More <i class="fa-solid fa-chevron-right text-[10px]"></i>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Latest News Section -->
+<section class="py-16 bg-white font-sans">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    
+    <!-- Section Header -->
+    <div class="text-center mb-12">
+      <span class="bg-green-50 text-[#6ab43e] text-[10px] font-bold px-4 py-1 rounded-full uppercase tracking-widest">
+        Latest News
+      </span>
+      <h2 class="text-4xl md:text-5xl font-black text-gray-900 mt-4">
+        Latest <span class="text-[#6ab43e]">News</span>
+      </h2>
+      <p class="text-gray-500 mt-4 max-w-2xl mx-auto text-sm">
+        Stay informed about our latest activities, events, and community impact
+      </p>
+    </div>
+
+    <!-- News Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+      
+      <!-- News Item 1 -->
+      <div class="group cursor-pointer">
+        <div class="relative overflow-hidden rounded-3xl mb-4 shadow-sm aspect-[4/3]">
+          <img src="https://res.cloudinary.com/saylani-welfare/image/upload/v1756445520/website-images/dynamic/ec853d98-57e6-47bf-9126-e7853cbf08a2.jpg" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1080px; height: 270px; margin: 0px; width: 410px;" alt="Saylani Welfare Trust - USA - Books" jsname="kn3ccd">
+          <span class="absolute top-3 right-3 bg-[#004a99] text-white text-[10px] font-bold px-3 py-1 rounded-md uppercase">News</span>
+        </div>
+        <div class="flex items-center text-gray-400 text-[11px] mb-2 font-semibold">
+          <svg class="w-3.5 h-3.5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          20/1/2026
+        </div>
+        <h3 class="text-sm font-black text-gray-900 leading-tight group-hover:text-[#6ab43e] transition-colors line-clamp-2">
+          Maulana Bashir Farooq Qadri reaches among flood victi...
+        </h3>
+      </div>
+
+      <!-- News Item 2 -->
+      <div class="group cursor-pointer">
+        <div class="relative overflow-hidden rounded-3xl mb-4 shadow-sm aspect-[4/3]">
+          <img src="https://www.saylaniwelfare.com/_next/image?url=https%3A%2F%2Fsaylaniwelfare.com%2Fapi%2Fmedia%2Ffile%2Fff7104fa-a812-4105-badc-857c6bbc9db1.png&amp;w=3840&amp;q=75" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1065px; height: 270px; margin: 0px; width: 410px;" alt="Saylani Welfare International Trust - Pakistan | Saylani Welfare" jsname="kn3ccd">
+          <span class="absolute top-3 right-3 bg-[#004a99] text-white text-[10px] font-bold px-3 py-1 rounded-md uppercase">News</span>
+        </div>
+        <div class="flex items-center text-gray-400 text-[11px] mb-2 font-semibold">
+          <svg class="w-3.5 h-3.5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          20/1/2026
+        </div>
+        <h3 class="text-sm font-black text-gray-900 leading-tight group-hover:text-[#6ab43e] transition-colors line-clamp-2">
+          A Heartfelt Visit of Saad Afridi CEO of Scents N Stories
+        </h3>
+      </div>
+
+      <!-- News Item 3 -->
+      <div class="group cursor-pointer">
+        <div class="relative overflow-hidden rounded-3xl mb-4 shadow-sm aspect-[4/3]">
+          <img src="https://saylaniwelfare.com/_next/image?url=https%3A%2F%2Fsaylaniwelfare.com%2Fapi%2Fmedia%2Ffile%2F08bf7ea7-041d-49b4-b6f5-50f3cca00829.jpg&amp;w=3840&amp;q=75" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 1130px; height: 270px; margin: 0px; width: 410px;" alt="News - Saylani Welfare | Saylani Welfare" jsname="kn3ccd">
+          <span class="absolute top-3 right-3 bg-[#004a99] text-white text-[10px] font-bold px-3 py-1 rounded-md uppercase">News</span>
+        </div>
+        <div class="flex items-center text-gray-400 text-[11px] mb-2 font-semibold">
+          <svg class="w-3.5 h-3.5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          20/1/2026
+        </div>
+        <h3 class="text-sm font-black text-gray-900 leading-tight group-hover:text-[#6ab43e] transition-colors line-clamp-2">
+          Javed Alam Odho, Additional IG Karachi, at Saylani Head...
+        </h3>
+      </div>
+
+      <!-- News Item 4 -->
+      <div class="group cursor-pointer">
+        <div class="relative overflow-hidden rounded-3xl mb-4 shadow-sm aspect-[4/3]">
+          <img src="https://saylaniwelfare.com/_next/image?url=https%3A%2F%2Fsaylaniwelfare.com%2Fapi%2Fmedia%2Ffile%2F51e53916-81e2-49af-8620-b723bf545ba1.jpg&amp;w=3840&amp;q=75" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 2048px; height: 270px; margin: 0px; width: 410px;" alt="Saylani Mega IT Exam 2025—A Glimpse of the Future! | Saylani Welfare" jsname="kn3ccd">
+          <span class="absolute top-3 right-3 bg-[#004a99] text-white text-[10px] font-bold px-3 py-1 rounded-md uppercase">News</span>
+        </div>
+        <div class="flex items-center text-gray-400 text-[11px] mb-2 font-semibold">
+          <svg class="w-3.5 h-3.5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          20/1/2026
+        </div>
+        <h3 class="text-sm font-black text-gray-900 leading-tight group-hover:text-[#6ab43e] transition-colors line-clamp-2">
+          Saylani Mega IT Exam 2025—A Glimpse of the Future!
+        </h3>
+      </div>
+
+    </div>
+
+    <!-- Bottom Button -->
+    <div class="flex justify-center">
+      <button class="bg-[#6ab43e] hover:bg-[#5da036] text-white font-bold py-3 px-10 rounded-full shadow-lg flex items-center gap-2 transition-all uppercase tracking-widest text-[11px]">
+        See More <span class="text-sm">›</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter Section -->
+<section class="bg-[#4ca735] py-20 text-white font-sans">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <h2 class="text-4xl font-black mb-4">Subscribe Our Newsletter</h2>
+    <p class="text-green-50 mb-10 opacity-90">Our organization has a long tradition of serving humanity and empowering the underprivileged.</p>
+    
+    <form class="flex flex-col md:flex-row items-center gap-4 max-w-2xl mx-auto">
+      <div class="relative w-full border-b border-white/50 focus-within:border-white transition-colors">
+        <span class="absolute inset-y-0 left-0 flex items-center pl-1">
+          <svg class="w-5 h-5 text-white/80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg>
+        </span>
+        <input type="email" placeholder="Type your email" class="w-full bg-transparent py-4 pl-10 pr-4 focus:outline-none placeholder:text-white/70 text-white font-medium">
+      </div>
+      <button class="bg-white text-[#4ca735] font-bold py-3 px-10 rounded-full hover:bg-green-50 transition-all flex items-center gap-2 uppercase tracking-widest text-sm whitespace-nowrap shadow-lg">
+        Subscribe <span class="text-lg">›</span>
+      </button>
+    </form>
+  </div>
+</section>
+
+
+<!-- MAIN FOOTER SECTION -->
+<footer class="bg-[#1e274a] pt-20 pb-10 text-white">
+    <div class="max-w-[1400px] mx-auto px-8 lg:px-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+            
+            <!-- Column 1: Brand & Social -->
+            <div class="space-y-6">
+                <img src="https://saylaniwelfare.com/_next/image?url=%2Fstatic%2Fsaylani_full_logo.png&amp;w=3840&amp;q=75" jsaction="" class="sFlh5c FyHeAf iPVvYb" style="max-width: 647px; width: 250px; height: 60px; margin: 25px 0px;" alt="Saylani Welfare Terms and Conditions | Saylani Welfare" jsname="kn3ccd">
+                <p class="text-[13.5px] leading-relaxed opacity-80 font-medium">
+                    Saylani Welfare International Trust is dedicated to uplifting the impoverished through comprehensive support services including food, health, and education.
+                </p>
+                <div class="flex flex-wrap gap-2 pt-2">
+                    <a href="#" class="w-8 h-8 bg-white text-[#1e274a] rounded-md flex items-center justify-center hover:bg-[#61b146] hover:text-white transition"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+                   <a href="#" class="w-8 h-8 bg-white rounded-md flex items-center justify-center hover:bg-[#6ab43e] transition-colors"><span class="text-black text-xs">𝕏</span></a>
+                    <a href="#" class="w-8 h-8 bg-white text-[#1e274a] rounded-md flex items-center justify-center hover:bg-[#61b146] hover:text-white transition"><i class="fa-brands fa-youtube text-sm"></i></a>
+                    <a href="#" class="w-8 h-8 bg-white text-[#1e274a] rounded-md flex items-center justify-center hover:bg-[#61b146] hover:text-white transition"><i class="fa-brands fa-instagram text-sm"></i></a>
+                    <a href="#" class="w-8 h-8 bg-white text-[#1e274a] rounded-md flex items-center justify-center hover:bg-[#61b146] hover:text-white transition"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
+                    <a href="#" class="w-8 h-8 bg-white text-[#1e274a] rounded-md flex items-center justify-center hover:bg-[#61b146] hover:text-white transition"><i class="fa-brands fa-tiktok text-sm"></i></a>
+                </div>
+            </div>
+
+            <!-- Column 2: Pages -->
+            <div>
+                <h4 class="text-lg font-black mb-8">Pages</h4>
+                <ul class="space-y-4 text-[14px] font-medium opacity-80">
+                    <li><a href="#" class="hover:text-[#61b146] transition">Home</a></li>
+                    <li><a href="#" class="hover:text-[#61b146] transition">About</a></li>
+                    <li><a href="#" class="hover:text-[#61b146] transition">Media</a></li>
+                    <li><a href="#" class="hover:text-[#61b146] transition">Contact Us</a></li>
+                    <li><a href="#" class="hover:text-[#61b146] transition">Bank Details</a></li>
+                    <li><a href="#" class="hover:text-[#61b146] transition">Donor Login Account</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Donation Categories -->
+            <div>
+                <h4 class="text-lg font-black mb-8">Donation Categories</h4>
+                <ul class="space-y-4 text-[14px] font-medium opacity-80">
+                    <li><a href="#" class="hover:text-[#61b146] transition">Sadqa e Jariah</a></li>
+                    <li><a href="#" class="hover:text-[#61b146] transition">Sadqa / Aqiqah Animal</a></li>
+                    <li><a href="#" class="hover:text-[#61b146] transition">Food Donation</a></li>
+                    <li><a href="#" class="hover:text-[#61b146] transition">Education</a></li>
+                    <li><a href="#" class="hover:text-[#61b146] transition">Medical & Healthcare</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Contact Us -->
+            <div>
+                <h4 class="text-lg font-black mb-8">Contact us</h4>
+                <ul class="space-y-5 text-[13px] font-medium opacity-80">
+                    <li class="flex gap-4">
+                        <i class="fa-solid fa-location-dot mt-1"></i>
+                        <span>A-25, Bahadurabad Chowrangi<br>Karachi, Pakistan</span>
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <i class="fa-regular fa-envelope"></i>
+                        <a href="mailto:info@saylaniwelfare.com" class="hover:text-[#61b146]">info@saylaniwelfare.com</a>
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+92 21 111 729 526 (UAN)</span>
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+92 21 38723526</span>
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                        <span>+92 311 1729526</span>
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+1 337 337 2370 (USA)</span>
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>(+44) 115 970 6256 (UK)</span>
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+1 888 572 3485 (CANADA)</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- COPYRIGHT BAR -->
+        <div class="mt-20 pt-8 border-t border-white/10 flex flex-wrap justify-between items-center gap-6">
+            <div class="flex flex-wrap items-center gap-4">
+                <p class="text-[12px] opacity-80">Copyright © 2026 Saylani Welfare International Trust. All Rights Reserved.</p>
+                <div class="bg-gray-800 px-2 py-1 rounded text-[10px] font-bold tracking-tighter border border-white/20">
+                    DMCA <span class="text-white">PROTECTED</span>
+                </div>
+            </div>
+            <div class="flex gap-6 text-[12px] font-bold opacity-80">
+                <a href="#" class="hover:text-[#61b146] transition">Terms & Conditions</a>
+                <a href="#" class="hover:text-[#61b146] transition">Privacy Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/yournumber" class="fixed bottom-6 right-6 w-14 h-14 bg-[#25d366] text-white rounded-full flex items-center justify-center text-3xl shadow-2xl z-50 hover:scale-110 transition active:scale-95">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+  </body>
+</html>
